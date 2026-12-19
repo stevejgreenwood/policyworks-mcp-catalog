@@ -4,9 +4,11 @@ PolicyWorks Pty Ltd (ABN 62 634 377 987) publishes deterministic REST APIs that 
 
 Machine-readable index: [llms.txt](llms.txt). Contact: steve@policyworks.com.au
 
-**Stores:** [Gumroad store](https://policywizard.gumroad.com) | [itch.io store](https://policyworks.itch.io) | itch.io packs: [Machines in the Walls Vol. 1](https://policyworks.itch.io/machines-in-the-walls-vol-1-empty-industrial-building), [Machines in the Walls Vol. 2](https://policyworks.itch.io/machines-in-the-walls-vol-2-subterranean-station), [Credit Roll](https://policyworks.itch.io/credit-roll), [Signal and Static](https://policyworks.itch.io/signal-and-static-scifi-ui-sfx)
+**Stores:** [Gumroad store](https://policywizard.gumroad.com) | [itch.io store](https://policyworks.itch.io) | itch.io packs: [Machines in the Walls Vol. 1](https://policyworks.itch.io/machines-in-the-walls-vol-1-empty-industrial-building), [Machines in the Walls Vol. 2](https://policyworks.itch.io/machines-in-the-walls-vol-2-subterranean-station), [Credit Roll](https://policyworks.itch.io/credit-roll), [Signal and Static](https://policyworks.itch.io/signal-and-static-scifi-ui-sfx), [Terminal Grid](https://policyworks.itch.io/terminal-grid-pixel-scifi-hud), [Retro CRT, Dither and Glitch Shader Pack](https://policyworks.itch.io/retro-crt-dither-shader-pack)
 
 **Registry names:** the 24 buyable servers are Live in the Official MCP Registry under `au.com.policyworks/*` ([registry listing](https://registry.modelcontextprotocol.io/v0.1/servers?search=au.com.policyworks)); each `server.json` is in [servers/](servers/).
+
+**itch.io Winter Sale:** 30% off every PolicyWorks itch.io pack in the [PolicyWorks Winter Sale](https://itch.io/s/243804/policyworks-winter-sale-30-off), or get all six packs together in the [PolicyWorks Sci-Fi Audio and Game Dev Bundle](https://itch.io/s/243816/policyworks-sci-fi-audio-game-dev-bundle) for US$32.00.
 
 ## APIs with paid credit packs (24)
 
@@ -80,9 +82,12 @@ Apify Actors can also be called through the Apify MCP server: `https://mcp.apify
 - [CNC: Layered Wall Art Bundle](https://policywizard.gumroad.com/l/nqtqkh) (Gumroad)
 - [CNC: Tabletop Gaming and Dice Trays Bundle](https://policywizard.gumroad.com/l/tdfyxh) (Gumroad)
 - [CNC: Workshop Jigs and Tool Racks Bundle](https://policywizard.gumroad.com/l/xurkwo) (Gumroad)
+- [Desk Organiser Bundle: finger joint pen caddy, desk tray and card box, SVG and DXF cut files](https://policywizard.gumroad.com/l/luajdu) (Gumroad)
 - [Machines in the Walls Vol. 1: Empty Industrial Building](https://policyworks.itch.io/machines-in-the-walls-vol-1-empty-industrial-building) (itch.io)
 - [Machines in the Walls Vol. 2: Subterranean Station and Utility Tunnels](https://policyworks.itch.io/machines-in-the-walls-vol-2-subterranean-station) (itch.io)
 - [Credit Roll: open-source licence and CC BY credits generator](https://policyworks.itch.io/credit-roll) (itch.io)
 - [Signal and Static: 120 sci-fi UI and terminal sound effects](https://policyworks.itch.io/signal-and-static-scifi-ui-sfx) (itch.io)
+- [Terminal Grid: 120+ pixel-art sci-fi and cyberpunk UI/HUD asset pack](https://policyworks.itch.io/terminal-grid-pixel-scifi-hud) (itch.io)
+- [Retro CRT, Dither and Glitch Shader Pack: 24 production shaders](https://policyworks.itch.io/retro-crt-dither-shader-pack) (itch.io)
 
 Outputs from compliance, tax, legal and financial tools are informational screening only and are not professional advice.
