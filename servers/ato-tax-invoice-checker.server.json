@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/ato-tax-invoice-checker",
+  "title": "ATO Tax Invoice Checker API",
+  "description": "Check Australian tax invoices against the ATO tax invoice requirements, with cited results.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ato-tax-invoice-checker.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ato-tax-invoice-checker.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

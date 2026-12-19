@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/doc-prep-api",
+  "title": "LLM Document Prep API",
+  "description": "Prepare documents for LLM pipelines.",
+  "version": "1.0.0",
+  "websiteUrl": "https://doc-prep-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://doc-prep-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

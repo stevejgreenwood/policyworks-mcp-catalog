@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/nexus-line",
+  "title": "Nexus Line",
+  "description": "Screen cross-border sales tax, VAT and GST registration thresholds in 89 jurisdictions.",
+  "version": "1.0.0",
+  "websiteUrl": "https://nexus-line.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nexus-line.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

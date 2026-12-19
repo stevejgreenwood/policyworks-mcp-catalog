@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/global-invoice-checker",
+  "title": "Global Invoice Checker API",
+  "description": "Deterministic invoice checks for EU and UK VAT, US, Canada, Japan, India and China export invoices.",
+  "version": "1.0.0",
+  "websiteUrl": "https://global-invoice-checker.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://global-invoice-checker.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

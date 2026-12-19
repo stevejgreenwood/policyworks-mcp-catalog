@@ -1,0 +1,68 @@
+# PolicyWorks APIs and MCP Servers
+
+> Deterministic REST APIs and remote MCP servers (Streamable HTTP) from PolicyWorks Pty Ltd. Free daily tier; prepaid Stripe credit packs for paid use.
+
+Stores: Gumroad https://policywizard.gumroad.com and itch.io https://policyworks.itch.io (Machines in the Walls Vol. 1 https://policyworks.itch.io/machines-in-the-walls-vol-1-empty-industrial-building, Vol. 2 https://policyworks.itch.io/machines-in-the-walls-vol-2-subterranean-station, Credit Roll https://policyworks.itch.io/credit-roll, Signal and Static https://policyworks.itch.io/signal-and-static-scifi-ui-sfx).
+
+## Paid credit packs available
+
+- [API Contract API](https://api-contract-api.steve-cc1.workers.dev/llms.txt): Static API contract analysis and schema tooling. MCP endpoint https://api-contract-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/api-contract-api
+- [ATO Tax Invoice Checker API](https://ato-tax-invoice-checker.steve-cc1.workers.dev/llms.txt): Check Australian tax invoices against the ATO tax invoice requirements, with cited results. MCP endpoint https://ato-tax-invoice-checker.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/ato-tax-invoice-checker
+- [Feed QA API](https://feed-qa-api.steve-cc1.workers.dev/llms.txt): Check Google Merchant Center, Amazon and Shopify product feeds. MCP endpoint https://feed-qa-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/feed-qa-api
+- [Global Address, Postal Code & Courier Label QA API](https://address-qa-api.steve-cc1.workers.dev/llms.txt): Check address, postal code and courier label formats. MCP endpoint https://address-qa-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/address-qa-api
+- [Global B2B Email, Domain & Phone Hygiene API](https://lead-hygiene-api.steve-cc1.workers.dev/llms.txt): Assess B2B email hygiene, domain readiness and phone formats. MCP endpoint https://lead-hygiene-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/lead-hygiene-api
+- [Global Bank & Payment Identifier Validator API](https://bank-id-api.steve-cc1.workers.dev/llms.txt): Validate bank and payment identifier formats and checksums (for example IBAN). MCP endpoint https://bank-id-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/bank-id-api
+- [Global Business Tax ID & Company Registration Validator API](https://tax-id-api.steve-cc1.workers.dev/llms.txt): Validate business tax ID and company registration number formats and checksums. MCP endpoint https://tax-id-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/tax-id-api
+- [Global Cron, DST, Timezone Overlap & SLA Window API](https://cron-tz-api.steve-cc1.workers.dev/llms.txt): Cron schedules, daylight saving, timezone overlap and SLA windows. MCP endpoint https://cron-tz-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/cron-tz-api
+- [Global Data Privacy Compliance Auditor](https://privacy-qa-api.steve-cc1.workers.dev/llms.txt): Screen websites and policies for data privacy compliance signals. MCP endpoint https://privacy-qa-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/privacy-qa-api
+- [Global Domain RDAP, Expiry, IDN Homograph & Brand Typosquatting API + MCP](https://domain-intel-api.steve-cc1.workers.dev/llms.txt): Domain RDAP and expiry checks, IDN homograph and brand typosquat screening. MCP endpoint https://domain-intel-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/domain-intel-api
+- [Global Email Deliverability & Domain Auth Auditor](https://mail-auth-api.steve-cc1.workers.dev/llms.txt): Email deliverability and domain authentication (SPF, DKIM, DMARC) diagnostics. MCP endpoint https://mail-auth-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/mail-auth-api
+- [Global GS1, Retail Barcode & Packaging Label QA API](https://barcode-qa-api.steve-cc1.workers.dev/llms.txt): Check GS1, retail barcode and packaging label structure and check digits. MCP endpoint https://barcode-qa-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/barcode-qa-api
+- [Global HS Code API](https://hs-code-api.steve-cc1.workers.dev/llms.txt): HS code lookup and classification support for trade. MCP endpoint https://hs-code-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/hs-code-api
+- [Global Invoice Checker API](https://global-invoice-checker.steve-cc1.workers.dev/llms.txt): Deterministic invoice checks for EU VAT, UK VAT, US, Canadian GST/HST, Japanese qualified invoices, Indian GST and China export invoices. MCP endpoint https://global-invoice-checker.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/global-invoice-checker
+- [Global Peppol, UBL 2.1 and EN 16931 E-Invoice API](https://einvoice-qa-api.steve-cc1.workers.dev/llms.txt): Check Peppol, UBL 2.1 and EN 16931 e-invoices. MCP endpoint https://einvoice-qa-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/einvoice-qa-api
+- [Global PII & Secret Redactor API](https://pii-guard-api.steve-cc1.workers.dev/llms.txt): Detect and redact likely personal data and secrets. MCP endpoint https://pii-guard-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/pii-guard-api
+- [Global SBOM and Supply-Chain Compliance Auditor](https://sbom-qa-api.steve-cc1.workers.dev/llms.txt): Audit SBOMs (SPDX, CycloneDX) for supply-chain compliance. MCP endpoint https://sbom-qa-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/sbom-qa-api
+- [Global VAT, GST, Reverse-Charge & Invoice Math API](https://tax-calc-api.steve-cc1.workers.dev/llms.txt): VAT, GST, reverse-charge and invoice math. MCP endpoint https://tax-calc-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/tax-calc-api
+- [Incoterms 2020 and Commercial Invoice Pre-Flight QA](https://incoterms-api.steve-cc1.workers.dev/llms.txt): Incoterms 2020 and commercial invoice pre-flight checks. MCP endpoint https://incoterms-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/incoterms-api
+- [Landed Cost API](https://landed-cost-api.steve-cc1.workers.dev/llms.txt): Indicative landed cost estimates from tariff schedules and de minimis thresholds. MCP endpoint https://landed-cost-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/landed-cost-api
+- [LLM Document Prep API](https://doc-prep-api.steve-cc1.workers.dev/llms.txt): Prepare documents for LLM pipelines. MCP endpoint https://doc-prep-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/doc-prep-api
+- [Nexus Line](https://nexus-line.steve-cc1.workers.dev/llms.txt): Screen cross-border sales tax, VAT and GST registration thresholds in 89 jurisdictions. MCP endpoint https://nexus-line.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/nexus-line
+- [Web Compliance Scanner API](https://web-compliance-api.steve-cc1.workers.dev/llms.txt): Scan public URLs for technical security, privacy and crawler signals. MCP endpoint https://web-compliance-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/web-compliance-api
+- [Workdays API](https://workdays-api.steve-cc1.workers.dev/llms.txt): Business days, holidays and settlement dates across 35 calendars. MCP endpoint https://workdays-api.steve-cc1.workers.dev/mcp. Registry: au.com.policyworks/workdays-api
+
+## Free tier only for now (paid checkout not yet open)
+
+- [Bank Recon API](https://bank-recon-api.steve-cc1.workers.dev/llms.txt): Parse bank statements, screen duplicates and support reconciliation. MCP endpoint https://bank-recon-api.steve-cc1.workers.dev/mcp
+- [Contract QA API](https://contract-qa-api.steve-cc1.workers.dev/llms.txt): Screen contracts and DPAs, build renewal calendars and draft clauses. MCP endpoint https://contract-qa-api.steve-cc1.workers.dev/mcp
+- [Global 3D Cartonization, Courier DIM Weight & Container Load Planner API](https://pack-dim-api.steve-cc1.workers.dev/llms.txt): 3D cartonisation, courier DIM weight and container load planning. MCP endpoint https://pack-dim-api.steve-cc1.workers.dev/mcp
+- [Global AI-Agent SQL Guardrail, Linter & Dialect Translator API + MCP](https://sql-guard-api.steve-cc1.workers.dev/llms.txt): Guardrail and lint SQL from AI agents, and translate dialects, without executing it. MCP endpoint https://sql-guard-api.steve-cc1.workers.dev/mcp
+- [Global AI-Agent Webhook QArail, Linter & Dialect Translator API + MCP](https://webhook-qa-api.steve-cc1.workers.dev/llms.txt): Lint and test webhooks used by AI agents. MCP endpoint https://webhook-qa-api.steve-cc1.workers.dev/mcp
+- [Global CSV, TSV & JSONL Data Profiler, Schema Inferrer & Drift Detector API + MCP](https://data-qa-api.steve-cc1.workers.dev/llms.txt): Profile CSV, TSV and JSONL data, infer schemas and detect drift. MCP endpoint https://data-qa-api.steve-cc1.workers.dev/mcp
+- [Global EDI X12 & UN/EDIFACT Validator, Parser & JSON Mapper API + MCP](https://edi-qa-api.steve-cc1.workers.dev/llms.txt): Validate, parse and map EDI X12 and UN/EDIFACT messages to JSON. MCP endpoint https://edi-qa-api.steve-cc1.workers.dev/mcp
+- [Global Financial Math API](https://finance-math-api.steve-cc1.workers.dev/llms.txt): Deterministic financial calculations for developers and AI agents. MCP endpoint https://finance-math-api.steve-cc1.workers.dev/mcp
+- [Global HTTP Security Headers, CSP & CORS Misconfiguration Auditor API + MCP](https://tls-headers-api.steve-cc1.workers.dev/llms.txt): Audit HTTP security headers, CSP and CORS, and suggest hardened configuration. MCP endpoint https://tls-headers-api.steve-cc1.workers.dev/mcp
+- [Global i18n, ICU MessageFormat, Pluralisation & Localisation QA API + MCP](https://i18n-qa-api.steve-cc1.workers.dev/llms.txt): Audit translation bundles, ICU MessageFormat and locale tags. MCP endpoint https://i18n-qa-api.steve-cc1.workers.dev/mcp
+- [Global ISO 20022 Payment Message Validator, Parser & Mapper API + MCP](https://iso20022-api.steve-cc1.workers.dev/llms.txt): Validate, parse and map ISO 20022 payment messages. MCP endpoint https://iso20022-api.steve-cc1.workers.dev/mcp
+- [Global JWT, JWKS, OAuth 2.1 & OIDC Security Linter](https://auth-lint-api.steve-cc1.workers.dev/llms.txt): Lint JWTs, JWKS, OAuth 2.1 and OIDC configuration for security issues. MCP endpoint https://auth-lint-api.steve-cc1.workers.dev/mcp
+- [Global LLM Prompt-Injection, Unicode-Smuggling & Agent Guardrail API + MCP](https://prompt-guard-api.steve-cc1.workers.dev/llms.txt): Detect prompt injection, Unicode smuggling and agent guardrail risks. MCP endpoint https://prompt-guard-api.steve-cc1.workers.dev/mcp
+- [Global Marketplace Fee, FBA & Unit-Economics Profit API](https://marketplace-margin-api.steve-cc1.workers.dev/llms.txt): Marketplace fee, FBA and unit-economics profit estimates. MCP endpoint https://marketplace-margin-api.steve-cc1.workers.dev/mcp
+- [Global Pricing Localiser API](https://pricing-loc-api.steve-cc1.workers.dev/llms.txt): Localised pricing, purchasing power and margin estimates. MCP endpoint https://pricing-loc-api.steve-cc1.workers.dev/mcp
+- [Global Schema.org JSON-LD, OpenGraph, Hreflang & Rich-Result QA API + MCP](https://seo-schema-api.steve-cc1.workers.dev/llms.txt): Audit Schema.org JSON-LD, OpenGraph and hreflang, and generate JSON-LD. MCP endpoint https://seo-schema-api.steve-cc1.workers.dev/mcp
+- [Global Scope 3 Carbon, Freight, Travel & Cloud/AI Emissions Calculator API](https://carbon-calc-api.steve-cc1.workers.dev/llms.txt): Screening estimates of Scope 3 emissions for freight, travel, cloud/AI and supplier spend. MCP endpoint https://carbon-calc-api.steve-cc1.workers.dev/mcp
+- [Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) & ARIA HTML Auditor API + MCP](https://a11y-qa-api.steve-cc1.workers.dev/llms.txt): Audit static HTML and ARIA, and calculate WCAG and APCA colour contrast. MCP endpoint https://a11y-qa-api.steve-cc1.workers.dev/mcp
+- [PolicyWorks Payroll Cost API](https://payroll-cost-api.steve-cc1.workers.dev/llms.txt): 2026 payroll cost planning estimates across 13+ countries. MCP endpoint https://payroll-cost-api.steve-cc1.workers.dev/mcp
+- [Returns Law API](https://returns-law-api.steve-cc1.workers.dev/llms.txt): Screen consumer returns against returns-law rules. MCP endpoint https://returns-law-api.steve-cc1.workers.dev/mcp
+- [RevRec API](https://revrec-api.steve-cc1.workers.dev/llms.txt): Subscription revenue schedules, billing proration and SaaS metrics. MCP endpoint https://revrec-api.steve-cc1.workers.dev/mcp
+- [Usage Rating API](https://usage-rating-api.steve-cc1.workers.dev/llms.txt): Rate SaaS and AI usage for metered billing. MCP endpoint https://usage-rating-api.steve-cc1.workers.dev/mcp
+
+## Apify Actors
+
+- [AusTender Contract Awards API](https://apify.com/policyworks/austender-contracts): Paid pay-per-event: US$5.00 per 1,000 results + US$0.005 per start
+- [Clean Page Extractor](https://apify.com/policyworks/clean-page-extractor): Paid pay-per-event: US$5.00 per 1,000 results + US$0.002 per start
+- [Sitemap and Broken Link SEO Auditor](https://apify.com/policyworks/sitemap-link-auditor): Paid pay-per-event: US$1.00 per 1,000 results + US$0.002 per start
+- [AusGeo Crosswalk](https://apify.com/policyworks/ausgeo-crosswalk): Paid pay-per-event: US$2.00 per 1,000 results + US$0.002 per start
+
+## Contact
+
+- PolicyWorks Pty Ltd, steve@policyworks.com.au

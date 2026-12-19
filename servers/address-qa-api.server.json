@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/address-qa-api",
+  "title": "Global Address, Postal Code & Courier Label QA API",
+  "description": "Check address, postal code and courier label formats.",
+  "version": "1.0.0",
+  "websiteUrl": "https://address-qa-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://address-qa-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

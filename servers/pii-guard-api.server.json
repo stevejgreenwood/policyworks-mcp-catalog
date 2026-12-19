@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/pii-guard-api",
+  "title": "Global PII & Secret Redactor API",
+  "description": "Detect and redact likely personal data and secrets.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pii-guard-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pii-guard-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

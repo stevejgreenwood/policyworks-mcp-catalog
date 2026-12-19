@@ -1,0 +1,4 @@
+registry-keys/
+*.key
+*.pem
+.env

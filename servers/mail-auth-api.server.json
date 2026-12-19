@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/mail-auth-api",
+  "title": "Global Email Deliverability & Domain Auth Auditor",
+  "description": "Email deliverability and domain authentication (SPF, DKIM, DMARC) diagnostics.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mail-auth-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mail-auth-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

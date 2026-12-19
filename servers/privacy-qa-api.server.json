@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/privacy-qa-api",
+  "title": "Global Data Privacy Compliance Auditor",
+  "description": "Screen websites and policies for data privacy compliance signals.",
+  "version": "1.0.0",
+  "websiteUrl": "https://privacy-qa-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://privacy-qa-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

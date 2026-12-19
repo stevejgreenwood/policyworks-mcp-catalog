@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/tax-calc-api",
+  "title": "Global VAT, GST, Reverse-Charge & Invoice Math API",
+  "description": "VAT, GST, reverse-charge and invoice math.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tax-calc-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tax-calc-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

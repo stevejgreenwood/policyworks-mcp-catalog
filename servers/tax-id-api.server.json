@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/tax-id-api",
+  "title": "Global Business Tax ID & Company Registration Validator API",
+  "description": "Validate business tax ID and company registration number formats and checksums.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tax-id-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tax-id-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

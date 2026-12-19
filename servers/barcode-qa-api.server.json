@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/barcode-qa-api",
+  "title": "Global GS1, Retail Barcode & Packaging Label QA API",
+  "description": "Check GS1, retail barcode and packaging label structure and check digits.",
+  "version": "1.0.0",
+  "websiteUrl": "https://barcode-qa-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://barcode-qa-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

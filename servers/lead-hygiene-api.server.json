@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/lead-hygiene-api",
+  "title": "Global B2B Email, Domain & Phone Hygiene API",
+  "description": "Assess B2B email hygiene, domain readiness and phone formats.",
+  "version": "1.0.0",
+  "websiteUrl": "https://lead-hygiene-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lead-hygiene-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}
