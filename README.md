@@ -6,7 +6,7 @@ Machine-readable index: [llms.txt](llms.txt). Contact: steve@policyworks.com.au
 
 **Stores:** [Gumroad store](https://policywizard.gumroad.com) | [itch.io store](https://policyworks.itch.io) | itch.io packs: [Machines in the Walls Vol. 1](https://policyworks.itch.io/machines-in-the-walls-vol-1-empty-industrial-building), [Machines in the Walls Vol. 2](https://policyworks.itch.io/machines-in-the-walls-vol-2-subterranean-station), [Credit Roll](https://policyworks.itch.io/credit-roll), [Signal and Static](https://policyworks.itch.io/signal-and-static-scifi-ui-sfx)
 
-**Registry names:** the 24 buyable servers are prepared for the Official MCP Registry under `au.com.policyworks/<slug>`; each `server.json` is in [servers/](servers/).
+**Registry names:** the 24 buyable servers are Live in the Official MCP Registry under `au.com.policyworks/*` ([registry listing](https://registry.modelcontextprotocol.io/v0.1/servers?search=au.com.policyworks)); each `server.json` is in [servers/](servers/).
 
 ## APIs with paid credit packs (24)
 
