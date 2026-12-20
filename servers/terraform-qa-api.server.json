@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/terraform-qa-api",
+  "title": "Terraform Plan & IaC Security, Tagging & Cost-Drift Linter API",
+  "description": "Audit Terraform plans for public buckets, open security groups, encryption and missing tags.",
+  "version": "1.0.0",
+  "websiteUrl": "https://terraform-qa-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://terraform-qa-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/graphql-qa-api",
+  "title": "GraphQL SDL Breaking-Change & Query Complexity Linter API",
+  "description": "Diff GraphQL schemas for breaking changes and score query complexity and depth.",
+  "version": "1.0.0",
+  "websiteUrl": "https://graphql-qa-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://graphql-qa-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

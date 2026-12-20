@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/gtin-collision-api",
+  "title": "Marketplace Feed GTIN, EAN, UPC & ISBN Collision Auditor API",
+  "description": "Audit marketplace feeds for invalid GTIN check digits and duplicate GTIN-to-SKU mappings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://gtin-collision-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gtin-collision-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

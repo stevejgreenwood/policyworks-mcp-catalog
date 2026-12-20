@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/dockerfile-qa-api",
+  "title": "Dockerfile Supply-Chain Security & Layer Efficiency Linter API",
+  "description": "Audit Dockerfiles for root users, unpinned base images, leaked secrets and layer order.",
+  "version": "1.0.0",
+  "websiteUrl": "https://dockerfile-qa-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dockerfile-qa-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

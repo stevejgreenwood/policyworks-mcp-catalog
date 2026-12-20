@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/k8s-policy-api",
+  "title": "Kubernetes YAML Security, RBAC & FinOps Policy Linter API",
+  "description": "Lint Kubernetes manifests for Pod Security, privileged containers, RBAC and resource limits.",
+  "version": "1.0.0",
+  "websiteUrl": "https://k8s-policy-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://k8s-policy-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}
