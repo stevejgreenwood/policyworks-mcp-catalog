@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/carbon-calc-api",
+  "title": "Global Scope 3 Carbon, Freight, Travel & Cloud/AI Emissions Calculator API",
+  "description": "Screening estimates of Scope 3 emissions for freight, travel, cloud/AI and supplier spend.",
+  "version": "1.0.0",
+  "websiteUrl": "https://carbon-calc-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://carbon-calc-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

@@ -43,17 +43,18 @@ Stores: Gumroad https://policywizard.gumroad.com and itch.io https://policyworks
 - [Global i18n, ICU MessageFormat, Pluralisation & Localisation QA API + MCP](https://i18n-qa-api.steve-cc1.workers.dev/llms.txt): Audit translation bundles, ICU MessageFormat and locale tags. MCP endpoint https://i18n-qa-api.steve-cc1.workers.dev/mcp Registry: au.com.policyworks/i18n-qa-api
 - [PolicyWorks Payroll Cost API](https://payroll-cost-api.steve-cc1.workers.dev/llms.txt): 2026 payroll cost planning estimates across 13+ countries. MCP endpoint https://payroll-cost-api.steve-cc1.workers.dev/mcp Registry: au.com.policyworks/payroll-cost-api
 - [RevRec API](https://revrec-api.steve-cc1.workers.dev/llms.txt): Subscription revenue schedules, billing proration and SaaS metrics. MCP endpoint https://revrec-api.steve-cc1.workers.dev/mcp Registry: au.com.policyworks/revrec-api
+
+- [Returns Law API](https://returns-law-api.steve-cc1.workers.dev/llms.txt): Screen consumer returns against returns-law rules. MCP endpoint https://returns-law-api.steve-cc1.workers.dev/mcp Registry: au.com.policyworks/returns-law-api
+- [Contract QA API](https://contract-qa-api.steve-cc1.workers.dev/llms.txt): Screen contracts and DPAs, build renewal calendars and draft clauses. MCP endpoint https://contract-qa-api.steve-cc1.workers.dev/mcp Registry: au.com.policyworks/contract-qa-api
+- [Global AI-Agent Webhook QArail, Linter & Dialect Translator API + MCP](https://webhook-qa-api.steve-cc1.workers.dev/llms.txt): Lint and test webhooks used by AI agents. MCP endpoint https://webhook-qa-api.steve-cc1.workers.dev/mcp Registry: au.com.policyworks/webhook-qa-api
+- [Global Scope 3 Carbon, Freight, Travel & Cloud/AI Emissions Calculator API](https://carbon-calc-api.steve-cc1.workers.dev/llms.txt): Screening estimates of Scope 3 emissions for freight, travel, cloud/AI and supplier spend. MCP endpoint https://carbon-calc-api.steve-cc1.workers.dev/mcp Registry: au.com.policyworks/carbon-calc-api
+- [Global Financial Math API](https://finance-math-api.steve-cc1.workers.dev/llms.txt): Deterministic financial calculations for developers and AI agents. MCP endpoint https://finance-math-api.steve-cc1.workers.dev/mcp Registry: au.com.policyworks/finance-math-api
+- [Global Pricing Localiser API](https://pricing-loc-api.steve-cc1.workers.dev/llms.txt): Localised pricing, purchasing power and margin estimates. MCP endpoint https://pricing-loc-api.steve-cc1.workers.dev/mcp Registry: au.com.policyworks/pricing-loc-api
 ## Free tier only for now (paid checkout not yet open)
 
-- [Contract QA API](https://contract-qa-api.steve-cc1.workers.dev/llms.txt): Screen contracts and DPAs, build renewal calendars and draft clauses. MCP endpoint https://contract-qa-api.steve-cc1.workers.dev/mcp
-- [Global AI-Agent Webhook QArail, Linter & Dialect Translator API + MCP](https://webhook-qa-api.steve-cc1.workers.dev/llms.txt): Lint and test webhooks used by AI agents. MCP endpoint https://webhook-qa-api.steve-cc1.workers.dev/mcp
 - [Global EDI X12 & UN/EDIFACT Validator, Parser & JSON Mapper API + MCP](https://edi-qa-api.steve-cc1.workers.dev/llms.txt): Validate, parse and map EDI X12 and UN/EDIFACT messages to JSON. MCP endpoint https://edi-qa-api.steve-cc1.workers.dev/mcp
-- [Global Financial Math API](https://finance-math-api.steve-cc1.workers.dev/llms.txt): Deterministic financial calculations for developers and AI agents. MCP endpoint https://finance-math-api.steve-cc1.workers.dev/mcp
 - [Global ISO 20022 Payment Message Validator, Parser & Mapper API + MCP](https://iso20022-api.steve-cc1.workers.dev/llms.txt): Validate, parse and map ISO 20022 payment messages. MCP endpoint https://iso20022-api.steve-cc1.workers.dev/mcp
 - [Global Marketplace Fee, FBA & Unit-Economics Profit API](https://marketplace-margin-api.steve-cc1.workers.dev/llms.txt): Marketplace fee, FBA and unit-economics profit estimates. MCP endpoint https://marketplace-margin-api.steve-cc1.workers.dev/mcp
-- [Global Pricing Localiser API](https://pricing-loc-api.steve-cc1.workers.dev/llms.txt): Localised pricing, purchasing power and margin estimates. MCP endpoint https://pricing-loc-api.steve-cc1.workers.dev/mcp
-- [Global Scope 3 Carbon, Freight, Travel & Cloud/AI Emissions Calculator API](https://carbon-calc-api.steve-cc1.workers.dev/llms.txt): Screening estimates of Scope 3 emissions for freight, travel, cloud/AI and supplier spend. MCP endpoint https://carbon-calc-api.steve-cc1.workers.dev/mcp
-- [Returns Law API](https://returns-law-api.steve-cc1.workers.dev/llms.txt): Screen consumer returns against returns-law rules. MCP endpoint https://returns-law-api.steve-cc1.workers.dev/mcp
 - [Usage Rating API](https://usage-rating-api.steve-cc1.workers.dev/llms.txt): Rate SaaS and AI usage for metered billing. MCP endpoint https://usage-rating-api.steve-cc1.workers.dev/mcp
 
 ## Apify Actors

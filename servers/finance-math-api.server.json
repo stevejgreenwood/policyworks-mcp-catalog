@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/finance-math-api",
+  "title": "Global Financial Math API",
+  "description": "Deterministic financial calculations for developers and AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://finance-math-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://finance-math-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

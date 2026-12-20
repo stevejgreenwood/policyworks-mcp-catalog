@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/webhook-qa-api",
+  "title": "Global AI-Agent Webhook QArail, Linter & Dialect Translator API + MCP",
+  "description": "Lint and test webhooks used by AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://webhook-qa-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://webhook-qa-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}
