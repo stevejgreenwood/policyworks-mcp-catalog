@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/tariff-origin-api",
+  "title": "Global FTA Rules-of-Origin & Regional Value Content API",
+  "description": "Calculate FTA regional value content, tariff shifts and origin preference eligibility.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tariff-origin-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tariff-origin-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/date-replay-api",
+  "title": "Spreadsheet & CSV Regional Date Ambiguity Replay API",
+  "description": "Replay ambiguous spreadsheet dates against US, UK/EU/AU and ISO date rules.",
+  "version": "1.0.0",
+  "websiteUrl": "https://date-replay-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://date-replay-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

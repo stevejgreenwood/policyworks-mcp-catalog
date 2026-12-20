@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/ukca-ce-api",
+  "title": "Global Product Conformity (CE, UKCA, FCC, PSE, BIS, RCM) QA API",
+  "description": "Check CE, UKCA, FCC, PSE, BIS and RCM conformity marks and declarations of conformity.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ukca-ce-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ukca-ce-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/sanctions-match-api",
+  "title": "B2B Counterparty Name & High-Risk Jurisdiction Screening API",
+  "description": "Normalise counterparty names and pre-screen high-risk jurisdictions for B2B onboarding.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sanctions-match-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sanctions-match-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

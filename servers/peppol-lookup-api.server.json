@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/peppol-lookup-api",
+  "title": "Global Peppol & E-Invoice Participant Routing Validator API",
+  "description": "Validate Peppol participant IDs, derive SML lookup hostnames and audit e-invoice routing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://peppol-lookup-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://peppol-lookup-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}
