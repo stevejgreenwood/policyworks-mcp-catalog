@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/edi-qa-api",
+  "title": "Global EDI X12 & UN/EDIFACT Validator, Parser & JSON Mapper API + MCP",
+  "description": "Validate, parse and map EDI X12 and UN/EDIFACT messages to JSON.",
+  "version": "1.0.0",
+  "websiteUrl": "https://edi-qa-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://edi-qa-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/marketplace-margin-api",
+  "title": "Global Marketplace Fee, FBA & Unit-Economics Profit API",
+  "description": "Marketplace fee, FBA and unit-economics profit estimates.",
+  "version": "1.0.0",
+  "websiteUrl": "https://marketplace-margin-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://marketplace-margin-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

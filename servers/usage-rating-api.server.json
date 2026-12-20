@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/usage-rating-api",
+  "title": "Usage Rating API",
+  "description": "Rate SaaS and AI usage for metered billing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://usage-rating-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://usage-rating-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}
