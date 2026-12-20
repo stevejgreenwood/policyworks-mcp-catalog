@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/prompt-guard-api",
+  "title": "Global LLM Prompt-Injection, Unicode-Smuggling & Agent Guardrail API + MCP",
+  "description": "Detect prompt injection, Unicode smuggling and agent guardrail risks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://prompt-guard-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://prompt-guard-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

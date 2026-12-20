@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/auth-lint-api",
+  "title": "Global JWT, JWKS, OAuth 2.1 & OIDC Security Linter",
+  "description": "Lint JWTs, JWKS, OAuth 2.1 and OIDC configuration for security issues.",
+  "version": "1.0.0",
+  "websiteUrl": "https://auth-lint-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://auth-lint-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

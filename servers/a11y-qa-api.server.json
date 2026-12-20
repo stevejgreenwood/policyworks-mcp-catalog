@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/a11y-qa-api",
+  "title": "Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) & ARIA HTML Auditor API + MCP",
+  "description": "Audit static HTML and ARIA, and calculate WCAG and APCA colour contrast.",
+  "version": "1.0.0",
+  "websiteUrl": "https://a11y-qa-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://a11y-qa-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

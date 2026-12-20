@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/sql-guard-api",
+  "title": "Global AI-Agent SQL Guardrail, Linter & Dialect Translator API + MCP",
+  "description": "Guardrail and lint SQL from AI agents, and translate dialects, without executing it.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sql-guard-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sql-guard-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

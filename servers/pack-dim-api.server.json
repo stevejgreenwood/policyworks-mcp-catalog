@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/pack-dim-api",
+  "title": "Global 3D Cartonization, Courier DIM Weight & Container Load Planner API",
+  "description": "3D cartonisation, courier DIM weight and container load planning.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pack-dim-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pack-dim-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/tls-headers-api",
+  "title": "Global HTTP Security Headers, CSP & CORS Misconfiguration Auditor API + MCP",
+  "description": "Audit HTTP security headers, CSP and CORS, and suggest hardened configuration.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tls-headers-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tls-headers-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.policyworks/payroll-cost-api",
+  "title": "PolicyWorks Payroll Cost API",
+  "description": "2026 payroll cost planning estimates across 13+ countries.",
+  "version": "1.0.0",
+  "websiteUrl": "https://payroll-cost-api.steve-cc1.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://payroll-cost-api.steve-cc1.workers.dev/mcp"
+    }
+  ]
+}
