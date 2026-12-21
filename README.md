@@ -82,7 +82,55 @@ Machine-readable index: [llms.txt](llms.txt). Contact: steve@policyworks.com.au
 - [Sitemap and Broken Link SEO Auditor](https://apify.com/policyworks/sitemap-link-auditor). Paid pay-per-event: US$1.00 per 1,000 results + US$0.002 per start.
 - [AusGeo Crosswalk: ASGS postcode, SA2, LGA and suburb](https://apify.com/policyworks/ausgeo-crosswalk). Paid pay-per-event: US$2.00 per 1,000 results + US$0.002 per start.
 
-Apify Actors can also be called through the Apify MCP server: `https://mcp.apify.com?tools=policyworks/austender-contracts,policyworks/clean-page-extractor,policyworks/sitemap-link-auditor,policyworks/ausgeo-crosswalk` (uses the caller's Apify token).
+- [AU Invoice Preflight: GST, ABN and Peppol](https://apify.com/policyworks/au-invoice-preflight). Paid pay-per-event: US$0.04 per invoice row checked + US$0.00005 per start.
+Apify Actors can also be called through the Apify MCP server: `https://mcp.apify.com?tools=policyworks/austender-contracts,policyworks/clean-page-extractor,policyworks/sitemap-link-auditor,policyworks/ausgeo-crosswalk,policyworks/au-invoice-preflight` (uses the caller's Apify token).
+
+## Weekly B2B intelligence feeds (Direct Stripe subscriptions)
+
+Weekly, machine-readable B2B intelligence feeds from PolicyWorks. Each feed has a live product page and a monthly subscription through Stripe.
+
+- [Battery Patent Lapse Radar](https://battery-patent-lapse-radar.steve-cc1.workers.dev/): Weekly US battery patent lapse intelligence: confirmed lapses, grace windows closing and maintenance fees due. US$59/month.
+- [Health Contract Renewal Ledger](https://health-contract-renewal-ledger.steve-cc1.workers.dev/): See which health contracts are approaching expiry, what changed after award and when to prepare for a rebid. US$79/month.
+- [Device Recall Exposure Ledger](https://device-recall-exposure-ledger.steve-cc1.workers.dev/): Turn FDA recall notices into reviewable evidence at UDI, model and lot level for distribution and hospital quality teams. US$89/month.
+- [US Grid Forecast Variance Brief](https://us-grid-forecast-variance-brief.steve-cc1.workers.dev/): Weekly day-ahead demand forecast diagnostics for seven US electricity markets. US$49/month.
+- [Deal Filing Delta](https://deal-filing-delta.steve-cc1.workers.dev/): Weekly SEC EDGAR M&A and capital-raise amendment diff intelligence. US$99/month.
+- [Enforcement Action Ledger](https://enforcement-action-ledger.steve-cc1.workers.dev/): Track enforcement actions across four regulators, what changed and which controls were implicated. US$119/month.
+- [Service Credit Clock](https://service-credit-clock.steve-cc1.workers.dev/): Track vendor incidents, check service credit deadlines and assemble the evidence for a claim. US$149/month.
+- [Freight Lane Change Ledger](https://freight-lane-change-ledger.steve-cc1.workers.dev/): Track waterway disruptions and customs duty changes that affect the same freight corridor. US$79/month.
+- [Federal Rebid and Subaward Watch](https://federal-rebid-subaward-watch.steve-cc1.workers.dev/): Weekly US federal prime rebid intelligence and subaward monitoring for GovCon capture teams. US$149/month.
+- [Sanctions and Export List Change Ledger](https://sanctions-export-change-ledger.steve-cc1.workers.dev/): Weekly sanctions and export-control changes across US Treasury OFAC, US Commerce CSL and UK FCDO/OFSI, as formula-safe CSV and JSON. US$199/month.
+- [Weekly Patch Priority Brief](https://weekly-patch-priority-brief.steve-cc1.workers.dev/): Prioritise patching with evidence from known exploitation, ransomware use and EPSS. US$99/month.
+- [Cross-Market Recall Ledger](https://cross-market-recall-ledger.steve-cc1.workers.dev/): Harmonised regulatory recalls across US CPSC, US openFDA and UK OPSS for importers and marketplace sellers. US$99/month.
+- [Airworthiness Directive Change Brief](https://airworthiness-directive-brief.steve-cc1.workers.dev/): Weekly verified 14 CFR Part 39 FAA airworthiness directive change ledger for aviation compliance. US$179/month.
+- [Clinical and Regulatory Milestone Ledger](https://clinical-milestone-ledger.steve-cc1.workers.dev/): Weekly phase 2/3 catalysts, registry updates and US FDA approval activity for biopharma teams. US$249/month.
+- [Carbon and Disclosure Rule Watch](https://carbon-disclosure-rule-watch.steve-cc1.workers.dev/): Machine-readable weekly feed tracking EU EUR-Lex and US Federal Register climate and disclosure rules. US$149/month.
+- [State Breach Filing Ledger](https://state-breach-filing-ledger.steve-cc1.workers.dev/): Weekly US state Attorney General and SEC Form 8-K Item 1.05 data breach filings with cross-jurisdiction reconciliation. US$99/month.
+- [Treasury Policy and Treaty Watch](https://treasury-policy-treaty-watch.steve-cc1.workers.dev/): Weekly US and EU tax policy intelligence and US Treasury reference data. US$129/month.
+- [Infrastructure Consent Radar](https://infrastructure-consent-radar.steve-cc1.workers.dev/): Track Australian EPBC referrals and US federal permitting milestones in one weekly feed. US$199/month.
+- [Trademark and Domain Dispute Watch](https://trademark-domain-dispute-watch.steve-cc1.workers.dev/): Track WIPO domain disputes and USPTO trademark rulemaking, pending cases and outcomes in one feed. US$79/month.
+- [Insider Buying and Form 4 Cluster Ledger](https://insider-buying-cluster-ledger.steve-cc1.workers.dev/): Weekly US SEC EDGAR Form 4 open-market purchases and multi-insider cluster buys, with Schedule 13D/13G cross-references. US$149/month.
+- [Border Refusal and Residue Watch](https://border-refusal-residue-watch.steve-cc1.workers.dev/): Cross-border food import refusals, residue alerts and MRL rulemaking from Australian, US and UK authorities. US$249/month.
+
+## Hosted B2B apps and workflow tools (Direct Stripe subscriptions)
+
+Hosted PolicyWorks workbenches for revenue, finance, compliance and operations teams, with monthly subscriptions through Stripe.
+
+- [Renewal Uplift Ledger](https://renewal-uplift-ledger.steve-cc1.workers.dev/): Explains which contract year, uplift cap, ramp or quote update moved renewal ARR. Built for HubSpot teams. US$149/month.
+- [CAC Payback Reconciliation](https://cac-payback-reconciliation.steve-cc1.workers.dev/): Reconciles customer acquisition cost and payback by cohort, channel and attribution model for HubSpot finance sign-off. US$199/month.
+- [Account Hierarchy Rollup Guard](https://account-hierarchy-rollup-guard.steve-cc1.workers.dev/): Deduplicates group ARR and open pipeline across parent and child accounts and flags hierarchy conflicts in HubSpot. US$129/month.
+- [MEDDPICC Evidence Audit](https://meddpicc-evidence-audit.steve-cc1.workers.dev/): Stage-gated HubSpot deal evidence freshness, conflict detection and unresolved qualification gaps. US$99/month.
+- [Usage and Support Risk Board](https://usage-support-risk-board.steve-cc1.workers.dev/): Surfaces early usage and support risk signals ahead of manual customer success reviews. US$149/month.
+- [Cash Vest Commission](https://cash-vest-commission.steve-cc1.workers.dev/): Cash-collected commission and clawback ledger for HubSpot. US$249/month.
+- [FX Payout Bridge](https://fx-payout-bridge.steve-cc1.workers.dev/): Test CSV payouts against JSON exchange rates before releasing multi-currency payouts. US$99/month.
+- [Registry Evidence Pack](https://registry-evidence-pack.steve-cc1.workers.dev/): Track changes across public registries and inspect the evidence behind each action. US$149/month.
+- [Order Line Verify](https://order-line-verify.steve-cc1.workers.dev/): Reconcile purchase orders, invoices and remittances against approved lines and see the dollar impact of exceptions. US$129/month.
+- [Privacy Request Evidence Clock](https://privacy-evidence-clock.steve-cc1.workers.dev/): Track privacy request deadlines and evidence while your team keeps control of identity checks, legal holds and deletion approval. US$149/month.
+- [Settlement Fee Inspector](https://settlement-fee-inspector.steve-cc1.workers.dev/): Effective-dated marketplace settlement fee audit workbench for Make, Zapier and n8n. US$199/month.
+- [Quote Margin Preflight](https://quote-margin-preflight.steve-cc1.workers.dev/): Deterministic margin gate for outbound proposals and statements of work, for Make, Zapier and n8n. US$119/month.
+- [Intercompany Match and FX Reconciler](https://intercompany-fx-reconciler.steve-cc1.workers.dev/): Multi-entity bilateral balance matching and FX variance decomposition. US$199/month.
+- [Exemption Certificate Renewal](https://exemption-certificate-renewal.steve-cc1.workers.dev/): State-by-state sales tax exemption and resale certificate renewal queue for Make, Zapier and n8n. US$129/month.
+- [SaaS Renewal and Shadow Spend Scanner](https://saas-renewal-scanner.steve-cc1.workers.dev/): See which SaaS renewals need a decision, where subscriptions overlap and how much annual spend you could recover. US$99/month.
+- [Workforce Expiry Vault](https://workforce-expiry-vault.steve-cc1.workers.dev/): Project-assignment pre-start exception queue for workforce licence, certification and expiry checks. US$149/month.
 
 ## Digital downloads
 
