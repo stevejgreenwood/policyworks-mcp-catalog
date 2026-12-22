@@ -1,6 +1,6 @@
 # PolicyWorks Class 1 & Class 2 Live B2B Catalog
 
-**PolicyWorks Pty Ltd (ABN 62 634 377 987)** operates **112 verified live B2B products**: **107 Direct Stripe** compliance workbenches, weekly intelligence feeds and deterministic REST/MCP APIs, plus **5 Apify Store** Pay-Per-Event (PPE) Actors.
+**PolicyWorks Pty Ltd (ABN 62 634 377 987)** operates **116 verified live B2B products**: **111 Direct Stripe** compliance workbenches, weekly intelligence feeds and deterministic REST/MCP APIs, plus **5 Apify Store** Pay-Per-Event (PPE) Actors.
 
 Machine-readable indexes: [`catalog.json`](catalog.json) | [`sitemap.xml`](sitemap.xml) | [`llms.txt`](llms.txt) | Official MCP Registry: [`au.com.policyworks/*`](https://registry.modelcontextprotocol.io/v0.1/servers?search=au.com.policyworks) | Support: `support@policyworks.com.au`
 
@@ -22,6 +22,10 @@ Highest-value recurring B2B compliance feeds, Xero and Peppol audit workbenches,
 | **Cash Vest Commission (P69)** | `Direct (Stripe)` | [cash-vest.policyworks.com.au](https://cash-vest.policyworks.com.au/) | Deterministic B2B validation workbench and API for Cash Vest Commission (P69) with audit-ready output and direct Stripe checkout. |
 | **AU Invoice Preflight (P04)** | `Apify Store PPE` | [apify.com/policyworks/au-invoice-preflight](https://apify.com/policyworks/au-invoice-preflight) | Check Australian tax invoices for ATO fields, GST errors, ABN/ACN checksums and Peppol routing, with a fix for every issue. US$0.04 per row. |
 | **AusTender Government Contract and Rebid Scraper** | `Apify Store PPE` | [apify.com/policyworks/austender-contracts](https://apify.com/policyworks/austender-contracts) | Find Australian Government contract awards on AusTender by supplier, agency, ABN, keyword, value or end date. Structured OCDS rows. US$0.005 per record. |
+| **Packaging EPR Calculator (P91)** | `Direct (Stripe)` | [packaging-epr-calculator.steve-cc1.workers.dev](https://packaging-epr-calculator.steve-cc1.workers.dev/) | Multi-site SKU packaging lineage and UK pEPR / German VerpackG filing workbench for Shopify merchants: material weight breakdown, fulfilment site overrides, exception and spec drift checks, and UK and DE filing exports. US$199/mo. |
+| **B2B Quote Margin Guard (P92)** | `Direct (Stripe)` | [b2b-quote-margin-guard.steve-cc1.workers.dev](https://b2b-quote-margin-guard.steve-cc1.workers.dev/) | Wholesale quote profitability and approvals for Shopify B2B: landed-margin waterfall, quantity-break simulator, floor breach and margin leak flags, approvals and draft order handoff, and a locked cost-basis ledger. US$179/mo. |
+| **Wholesale Exposure Board (P51)** | `Direct (Stripe)` | [wholesale-exposure-board.steve-cc1.workers.dev](https://wholesale-exposure-board.steve-cc1.workers.dev/) | Shopify Plus B2B net-terms credit control and overdue receivables queue: overdue invoice ageing, company exposure and credit utilisation, credit-hold preflight simulator, and audit exports. US$149/mo. |
+| **Promo Margin Sentinel (P53)** | `Direct (Stripe)` | [promo-margin-sentinel.steve-cc1.workers.dev](https://promo-margin-sentinel.steve-cc1.workers.dev/) | Promo stack margin protection for Shopify stores: promo combination leaderboard, order margin waterfall, breached order and annualised leakage totals, and a pre-campaign what-if simulator. US$129/mo. |
 
 ## Quickstart: Connect PolicyWorks MCP Servers or Apify Actors in 30 Seconds
 
@@ -29,7 +33,7 @@ Highest-value recurring B2B compliance feeds, Xero and Peppol audit workbenches,
 2. **Remote MCP (Claude, Cursor, ChatGPT):** Copy any API server's `/mcp` endpoint (for example `https://ato-invoice.policyworks.com.au/mcp` or `https://peppol.policyworks.com.au/mcp`) and add it as a remote MCP server. Free daily tiers need no key; send paid keys as `Authorization: Bearer <key>`.
 3. **Apify Store PPE Actors:** Run on Apify or connect via `https://mcp.apify.com?tools=policyworks/au-invoice-preflight`.
 
-## Complete Live Directory by Buyer Category (112 Products)
+## Complete Live Directory by Buyer Category (116 Products)
 
 Ranked from highest-ARPU recurring compliance and intelligence categories down:
 
@@ -165,7 +169,7 @@ Ranked from highest-ARPU recurring compliance and intelligence categories down:
 | 162 | Global Email Deliverability and Domain Auth Auditor | `Direct (Stripe)` | [mail-auth-api.steve-cc1.workers.dev](https://mail-auth-api.steve-cc1.workers.dev/) | Audit domain email authentication, count SPF lookups and analyse raw email headers. |
 | 163 | Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) and ARIA HTML Auditor API + MCP | `Direct (Stripe)` | [a11y-qa-api.steve-cc1.workers.dev](https://a11y-qa-api.steve-cc1.workers.dev/) | Deterministic B2B validation workbench and API for Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) and ARIA HTML Auditor API + MCP with audit-ready output and direct Stripe checkout. |
 
-### 7. Ecommerce Feeds, Logistics, Barcode & SEO QA (11 live)
+### 7. Ecommerce Feeds, Logistics, Barcode & SEO QA (15 live)
 
 *Tier 3 - Broad B2B Commerce & Ops*
 
@@ -182,6 +186,10 @@ Ranked from highest-ARPU recurring compliance and intelligence categories down:
 | 127 | Global B2B Email, Domain and Phone Hygiene API | `Direct (Stripe)` | [lead-hygiene-api.steve-cc1.workers.dev](https://lead-hygiene-api.steve-cc1.workers.dev/) | Deterministic B2B validation workbench and API for Global B2B Email, Domain and Phone Hygiene API with audit-ready output and direct Stripe checkout. |
 | 34 | Company Domain Provenance (P34) | `Direct (Stripe)` | [company-domain-provenance.steve-cc1.workers.dev](https://company-domain-provenance.steve-cc1.workers.dev/) | Deterministic B2B validation workbench and API for Company Domain Provenance (P34) with audit-ready output and direct Stripe checkout. |
 | 139 | AusGeo Crosswalk: Australian Postcode, LGA and SA2 Geo Crosswalk | `Apify Store PPE` | [apify.com/policyworks/ausgeo-crosswalk](https://apify.com/policyworks/ausgeo-crosswalk) | Convert Australian postcodes, suburbs, LGAs and SA2 areas, and map ASGS 2021 to 2026 boundaries, with population or area weights. US$0.002 per row. |
+| 91 | Packaging EPR Calculator (P91) | `Direct (Stripe)` | [packaging-epr-calculator.steve-cc1.workers.dev](https://packaging-epr-calculator.steve-cc1.workers.dev/) | Multi-site SKU packaging lineage and UK pEPR / German VerpackG filing workbench for Shopify merchants: material weight breakdown, fulfilment site overrides, exception and spec drift checks, and UK and DE filing exports. US$199/mo. |
+| 92 | B2B Quote Margin Guard (P92) | `Direct (Stripe)` | [b2b-quote-margin-guard.steve-cc1.workers.dev](https://b2b-quote-margin-guard.steve-cc1.workers.dev/) | Wholesale quote profitability and approvals for Shopify B2B: landed-margin waterfall, quantity-break simulator, floor breach and margin leak flags, approvals and draft order handoff, and a locked cost-basis ledger. US$179/mo. |
+| 51 | Wholesale Exposure Board (P51) | `Direct (Stripe)` | [wholesale-exposure-board.steve-cc1.workers.dev](https://wholesale-exposure-board.steve-cc1.workers.dev/) | Shopify Plus B2B net-terms credit control and overdue receivables queue: overdue invoice ageing, company exposure and credit utilisation, credit-hold preflight simulator, and audit exports. US$149/mo. |
+| 53 | Promo Margin Sentinel (P53) | `Direct (Stripe)` | [promo-margin-sentinel.steve-cc1.workers.dev](https://promo-margin-sentinel.steve-cc1.workers.dev/) | Promo stack margin protection for Shopify stores: promo combination leaderboard, order margin waterfall, breached order and annualised leakage totals, and a pre-campaign what-if simulator. US$129/mo. |
 
 ### 8. AI Agent Guardrails, Data Quality & API Contract QA (11 live)
 

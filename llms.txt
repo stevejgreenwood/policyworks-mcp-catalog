@@ -1,6 +1,6 @@
 # PolicyWorks Class 1 & Class 2 Live B2B Product Catalog
 
-> 112 verified live B2B products (107 Direct Stripe feeds/workbenches/APIs + 5 Apify Store PPE Actors). Updated 2026-12-22.
+> 116 verified live B2B products (111 Direct Stripe feeds/workbenches/APIs + 5 Apify Store PPE Actors). Updated 2026-12-22.
 > Publisher: PolicyWorks Pty Ltd (ABN 62 634 377 987, Brisbane, Australia). Contact: support@policyworks.com.au
 
 ## Flagship High-ARPU B2B Products
@@ -17,6 +17,10 @@
 - [Cash Vest Commission (P69)](https://cash-vest.policyworks.com.au/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Cash Vest Commission (P69) with audit-ready output and direct Stripe checkout.
 - [AU Invoice Preflight (P04)](https://apify.com/policyworks/au-invoice-preflight) [Apify Store]: Check Australian tax invoices for ATO fields, GST errors, ABN/ACN checksums and Peppol routing, with a fix for every issue. US$0.04 per row.
 - [AusTender Government Contract and Rebid Scraper](https://apify.com/policyworks/austender-contracts) [Apify Store]: Find Australian Government contract awards on AusTender by supplier, agency, ABN, keyword, value or end date. Structured OCDS rows. US$0.005 per record.
+- [Packaging EPR Calculator (P91)](https://packaging-epr-calculator.steve-cc1.workers.dev/) [Direct (Stripe)]: Multi-site SKU packaging lineage and UK pEPR / German VerpackG filing workbench for Shopify merchants: material weight breakdown, fulfilment site overrides, exception and spec drift checks, and UK and DE filing exports. US$199/mo.
+- [B2B Quote Margin Guard (P92)](https://b2b-quote-margin-guard.steve-cc1.workers.dev/) [Direct (Stripe)]: Wholesale quote profitability and approvals for Shopify B2B: landed-margin waterfall, quantity-break simulator, floor breach and margin leak flags, approvals and draft order handoff, and a locked cost-basis ledger. US$179/mo.
+- [Wholesale Exposure Board (P51)](https://wholesale-exposure-board.steve-cc1.workers.dev/) [Direct (Stripe)]: Shopify Plus B2B net-terms credit control and overdue receivables queue: overdue invoice ageing, company exposure and credit utilisation, credit-hold preflight simulator, and audit exports. US$149/mo.
+- [Promo Margin Sentinel (P53)](https://promo-margin-sentinel.steve-cc1.workers.dev/) [Direct (Stripe)]: Promo stack margin protection for Shopify stores: promo combination leaderboard, order margin waterfall, breached order and annualised leakage totals, and a pre-campaign what-if simulator. US$129/mo.
 
 ## 1. Biotech, Clinical, Aviation & Regulatory Intelligence Feeds (10 live)
 
@@ -126,7 +130,7 @@
 - [Global Email Deliverability and Domain Auth Auditor](https://mail-auth-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Audit domain email authentication, count SPF lookups and analyse raw email headers.
 - [Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) and ARIA HTML Auditor API + MCP](https://a11y-qa-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) and ARIA HTML Auditor API + MCP with audit-ready output and direct Stripe checkout.
 
-## 7. Ecommerce Feeds, Logistics, Barcode & SEO QA (11 live)
+## 7. Ecommerce Feeds, Logistics, Barcode & SEO QA (15 live)
 
 - [Feed QA API](https://feed-qa-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Feed QA API with audit-ready output and direct Stripe checkout.
 - [Marketplace Feed GTIN, EAN, UPC and ISBN Collision Auditor API](https://gtin-collision-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Marketplace Feed GTIN, EAN, UPC and ISBN Collision Auditor API with audit-ready output and direct Stripe checkout.
@@ -139,6 +143,10 @@
 - [Global B2B Email, Domain and Phone Hygiene API](https://lead-hygiene-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Global B2B Email, Domain and Phone Hygiene API with audit-ready output and direct Stripe checkout.
 - [Company Domain Provenance (P34)](https://company-domain-provenance.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Company Domain Provenance (P34) with audit-ready output and direct Stripe checkout.
 - [AusGeo Crosswalk: Australian Postcode, LGA and SA2 Geo Crosswalk](https://apify.com/policyworks/ausgeo-crosswalk) [Apify Store]: Convert Australian postcodes, suburbs, LGAs and SA2 areas, and map ASGS 2021 to 2026 boundaries, with population or area weights. US$0.002 per row.
+- [Packaging EPR Calculator (P91)](https://packaging-epr-calculator.steve-cc1.workers.dev/) [Direct (Stripe)]: Multi-site SKU packaging lineage and UK pEPR / German VerpackG filing workbench for Shopify merchants: material weight breakdown, fulfilment site overrides, exception and spec drift checks, and UK and DE filing exports. US$199/mo.
+- [B2B Quote Margin Guard (P92)](https://b2b-quote-margin-guard.steve-cc1.workers.dev/) [Direct (Stripe)]: Wholesale quote profitability and approvals for Shopify B2B: landed-margin waterfall, quantity-break simulator, floor breach and margin leak flags, approvals and draft order handoff, and a locked cost-basis ledger. US$179/mo.
+- [Wholesale Exposure Board (P51)](https://wholesale-exposure-board.steve-cc1.workers.dev/) [Direct (Stripe)]: Shopify Plus B2B net-terms credit control and overdue receivables queue: overdue invoice ageing, company exposure and credit utilisation, credit-hold preflight simulator, and audit exports. US$149/mo.
+- [Promo Margin Sentinel (P53)](https://promo-margin-sentinel.steve-cc1.workers.dev/) [Direct (Stripe)]: Promo stack margin protection for Shopify stores: promo combination leaderboard, order margin waterfall, breached order and annualised leakage totals, and a pre-campaign what-if simulator. US$129/mo.
 
 ## 8. AI Agent Guardrails, Data Quality & API Contract QA (11 live)
 

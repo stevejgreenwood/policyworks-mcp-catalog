@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T17:10:00+10:00",
+  "generated_at": "2026-12-22T21:30:00+10:00",
   "publisher": "PolicyWorks Pty Ltd (ABN 62 634 377 987)",
   "scope": "Class 1 and Class 2 live products only (Passive Reserve excluded)",
   "counts": {
-    "total_live": 112,
-    "direct_stripe": 107,
+    "total_live": 116,
+    "direct_stripe": 111,
     "apify_store": 5,
-    "flagship_high_arpu": 12,
+    "flagship_high_arpu": 16,
     "custom_domain_policyworks_com_au": 10
   },
   "flagship_ids": [
@@ -22,7 +22,11 @@
     65,
     69,
     4,
-    114
+    114,
+    91,
+    92,
+    51,
+    53
   ],
   "clusters": [
     {
@@ -72,7 +76,7 @@
       "id": "ecommerce-feeds-logistics-seo",
       "name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
       "revenue_tier": "Tier 3 - Broad B2B Commerce & Ops",
-      "product_count": 11
+      "product_count": 15
     },
     {
       "rank": 8,
@@ -1649,6 +1653,62 @@
       "url": "https://apify.com/policyworks/clean-page-extractor",
       "http_status": 200,
       "description": "Turn public web pages into clean, LLM-ready Markdown plus JSON metadata, headings, tables and links for RAG and AI agents. US$0.005 per page.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 91,
+      "name": "Packaging EPR Calculator (P91)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://packaging-epr-calculator.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Multi-site SKU packaging lineage and UK pEPR / German VerpackG filing workbench for Shopify merchants: material weight breakdown, fulfilment site overrides, exception and spec drift checks, and UK and DE filing exports. US$199/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 92,
+      "name": "B2B Quote Margin Guard (P92)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://b2b-quote-margin-guard.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Wholesale quote profitability and approvals for Shopify B2B: landed-margin waterfall, quantity-break simulator, floor breach and margin leak flags, approvals and draft order handoff, and a locked cost-basis ledger. US$179/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 51,
+      "name": "Wholesale Exposure Board (P51)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://wholesale-exposure-board.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Shopify Plus B2B net-terms credit control and overdue receivables queue: overdue invoice ageing, company exposure and credit utilisation, credit-hold preflight simulator, and audit exports. US$149/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 53,
+      "name": "Promo Margin Sentinel (P53)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://promo-margin-sentinel.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Promo stack margin protection for Shopify stores: promo combination leaderboard, order margin waterfall, breached order and annualised leakage totals, and a pre-campaign what-if simulator. US$129/mo.",
       "verified_at": "2026-12-22"
     }
   ]
