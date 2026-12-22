@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T21:30:00+10:00",
+  "generated_at": "2026-12-22T21:50:00+10:00",
   "publisher": "PolicyWorks Pty Ltd (ABN 62 634 377 987)",
   "scope": "Class 1 and Class 2 live products only (Passive Reserve excluded)",
   "counts": {
-    "total_live": 116,
-    "direct_stripe": 111,
+    "total_live": 126,
+    "direct_stripe": 121,
     "apify_store": 5,
-    "flagship_high_arpu": 16,
+    "flagship_high_arpu": 25,
     "custom_domain_policyworks_com_au": 10
   },
   "flagship_ids": [
@@ -26,7 +26,16 @@
     91,
     92,
     51,
-    53
+    53,
+    12,
+    14,
+    52,
+    54,
+    55,
+    56,
+    57,
+    89,
+    90
   ],
   "clusters": [
     {
@@ -48,7 +57,7 @@
       "id": "au-tax-bas-xero-peppol-einvoicing",
       "name": "AU Tax, BAS, Xero & Global Peppol E-Invoicing",
       "revenue_tier": "Tier 1 - Flagship High-Intent Conversion",
-      "product_count": 10
+      "product_count": 11
     },
     {
       "rank": 4,
@@ -76,7 +85,7 @@
       "id": "ecommerce-feeds-logistics-seo",
       "name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
       "revenue_tier": "Tier 3 - Broad B2B Commerce & Ops",
-      "product_count": 15
+      "product_count": 24
     },
     {
       "rank": 8,
@@ -1709,6 +1718,146 @@
       "url": "https://promo-margin-sentinel.steve-cc1.workers.dev/",
       "http_status": 200,
       "description": "Promo stack margin protection for Shopify stores: promo combination leaderboard, order margin waterfall, breached order and annualised leakage totals, and a pre-campaign what-if simulator. US$129/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 12,
+      "name": "Dispute Evidence Ledger (P12)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://dispute-evidence-ledger.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Standalone chargeback evidence workbench for risk and finance teams: reason-code evidence checklists and case ledger, usable directly or connected to Shopify, with flat monthly pricing and no percentage recovery fees. US$179/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 14,
+      "name": "Market Margin Simulator (P14)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://market-margin-simulator.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Cross-border pricing and landed-margin workbench for finance and merchandising teams: SKU-by-market contribution heatmaps, DDP versus DAP landed-cost waterfalls, and duty, import VAT or GST, FX and promotional margin-floor simulations. US$199/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 52,
+      "name": "Warehouse Split Cost (P52)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://warehouse-split-cost.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Multi-node freight intelligence for Shopify stores: split leakage board, avoidable second-parcel tracking, order split audit and a rebalance simulator with ranked SKU transfer decisions. US$199/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 54,
+      "name": "Credit Liability Close (P54)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://credit-liability-close.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Deferred revenue and gift card redemption engine: reconciles deferred gift card and store credit liabilities against general ledger control accounts by period and currency, with journal CSV, reconciliation CSV and audit chain JSON exports. US$149/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 55,
+      "name": "Return Pattern Review (P55)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://return-pattern-review.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Portal-agnostic cross-market return pattern workbench: net unrecoverable loss after inventory recovery, flagged review cases by severity, read-only with pseudonymous IDs and human review only. US$179/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 56,
+      "name": "Prepay Cohort Lab (P56)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://prepay-cohort-lab.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Prepay cohort contribution heatmap and sensitivity lab: prepay discount by uptake matrix across 3, 6 and 12 month terms, hurdle and break-even checks, and term comparison. US$149/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 57,
+      "name": "Bundle Freight Lab (P57)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://bundle-freight-lab.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Bundle freight analysis for Shopify stores: compares order subtotals against parcel volume to test bundle and free-shipping thresholds, with formula-safe CSV and audit JSON exports. US$129/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 89,
+      "name": "Price Parity Monitor (P89)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://price-parity-monitor.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Shopify multi-currency price parity monitor: tracks cross-border parity drift and VAT stripping across EU and UK markets, flags arbitrage and MAP breaches, and runs a repricing simulator with an audit ledger. US$149/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 90,
+      "name": "Checkout Friction Studio (P90)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://checkout-friction-studio.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Checkout friction analysis for Shopify stores: six-step checkout funnel and coverage by country, device and gateway, gateway decline triage, and a recovery priority simulator with audit exports. US$129/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 6,
+      "name": "VAT Evidence Watch (P06)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 3,
+      "cluster_id": "au-tax-bas-xero-peppol-einvoicing",
+      "cluster_name": "AU Tax, BAS, Xero & Global Peppol E-Invoicing",
+      "flagship_high_arpu": false,
+      "priority": 0.9,
+      "url": "https://vat-evidence-watch.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Review EU and UK VAT registrations, location signals and registry evidence from order data or CSV, with weekly Monday rechecks, an audit readiness dashboard, and accountant ledger, exceptions and JSON evidence pack exports. US$18.99/mo.",
       "verified_at": "2026-12-22"
     }
   ]

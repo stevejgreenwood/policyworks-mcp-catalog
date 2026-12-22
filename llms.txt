@@ -1,6 +1,6 @@
 # PolicyWorks Class 1 & Class 2 Live B2B Product Catalog
 
-> 116 verified live B2B products (111 Direct Stripe feeds/workbenches/APIs + 5 Apify Store PPE Actors). Updated 2026-12-22.
+> 126 verified live B2B products (121 Direct Stripe feeds/workbenches/APIs + 5 Apify Store PPE Actors). Updated 2026-12-22.
 > Publisher: PolicyWorks Pty Ltd (ABN 62 634 377 987, Brisbane, Australia). Contact: support@policyworks.com.au
 
 ## Flagship High-ARPU B2B Products
@@ -21,6 +21,15 @@
 - [B2B Quote Margin Guard (P92)](https://b2b-quote-margin-guard.steve-cc1.workers.dev/) [Direct (Stripe)]: Wholesale quote profitability and approvals for Shopify B2B: landed-margin waterfall, quantity-break simulator, floor breach and margin leak flags, approvals and draft order handoff, and a locked cost-basis ledger. US$179/mo.
 - [Wholesale Exposure Board (P51)](https://wholesale-exposure-board.steve-cc1.workers.dev/) [Direct (Stripe)]: Shopify Plus B2B net-terms credit control and overdue receivables queue: overdue invoice ageing, company exposure and credit utilisation, credit-hold preflight simulator, and audit exports. US$149/mo.
 - [Promo Margin Sentinel (P53)](https://promo-margin-sentinel.steve-cc1.workers.dev/) [Direct (Stripe)]: Promo stack margin protection for Shopify stores: promo combination leaderboard, order margin waterfall, breached order and annualised leakage totals, and a pre-campaign what-if simulator. US$129/mo.
+- [Dispute Evidence Ledger (P12)](https://dispute-evidence-ledger.steve-cc1.workers.dev/) [Direct (Stripe)]: Standalone chargeback evidence workbench for risk and finance teams: reason-code evidence checklists and case ledger, usable directly or connected to Shopify, with flat monthly pricing and no percentage recovery fees. US$179/mo.
+- [Market Margin Simulator (P14)](https://market-margin-simulator.steve-cc1.workers.dev/) [Direct (Stripe)]: Cross-border pricing and landed-margin workbench for finance and merchandising teams: SKU-by-market contribution heatmaps, DDP versus DAP landed-cost waterfalls, and duty, import VAT or GST, FX and promotional margin-floor simulations. US$199/mo.
+- [Warehouse Split Cost (P52)](https://warehouse-split-cost.steve-cc1.workers.dev/) [Direct (Stripe)]: Multi-node freight intelligence for Shopify stores: split leakage board, avoidable second-parcel tracking, order split audit and a rebalance simulator with ranked SKU transfer decisions. US$199/mo.
+- [Credit Liability Close (P54)](https://credit-liability-close.steve-cc1.workers.dev/) [Direct (Stripe)]: Deferred revenue and gift card redemption engine: reconciles deferred gift card and store credit liabilities against general ledger control accounts by period and currency, with journal CSV, reconciliation CSV and audit chain JSON exports. US$149/mo.
+- [Return Pattern Review (P55)](https://return-pattern-review.steve-cc1.workers.dev/) [Direct (Stripe)]: Portal-agnostic cross-market return pattern workbench: net unrecoverable loss after inventory recovery, flagged review cases by severity, read-only with pseudonymous IDs and human review only. US$179/mo.
+- [Prepay Cohort Lab (P56)](https://prepay-cohort-lab.steve-cc1.workers.dev/) [Direct (Stripe)]: Prepay cohort contribution heatmap and sensitivity lab: prepay discount by uptake matrix across 3, 6 and 12 month terms, hurdle and break-even checks, and term comparison. US$149/mo.
+- [Bundle Freight Lab (P57)](https://bundle-freight-lab.steve-cc1.workers.dev/) [Direct (Stripe)]: Bundle freight analysis for Shopify stores: compares order subtotals against parcel volume to test bundle and free-shipping thresholds, with formula-safe CSV and audit JSON exports. US$129/mo.
+- [Price Parity Monitor (P89)](https://price-parity-monitor.steve-cc1.workers.dev/) [Direct (Stripe)]: Shopify multi-currency price parity monitor: tracks cross-border parity drift and VAT stripping across EU and UK markets, flags arbitrage and MAP breaches, and runs a repricing simulator with an audit ledger. US$149/mo.
+- [Checkout Friction Studio (P90)](https://checkout-friction-studio.steve-cc1.workers.dev/) [Direct (Stripe)]: Checkout friction analysis for Shopify stores: six-step checkout funnel and coverage by country, device and gateway, gateway decline triage, and a recovery priority simulator with audit exports. US$129/mo.
 
 ## 1. Biotech, Clinical, Aviation & Regulatory Intelligence Feeds (10 live)
 
@@ -53,7 +62,7 @@
 - [Global Product Conformity (CE, UKCA, FCC, PSE, BIS, RCM) QA API](https://ukca-ce-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Global Product Conformity (CE, UKCA, FCC, PSE, BIS, RCM) QA API with audit-ready output and direct Stripe checkout.
 - [Returns Law API](https://returns-law-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Returns Law API with audit-ready output and direct Stripe checkout.
 
-## 3. AU Tax, BAS, Xero & Global Peppol E-Invoicing (10 live)
+## 3. AU Tax, BAS, Xero & Global Peppol E-Invoicing (11 live)
 
 - [ATO Tax Invoice Checker API](https://ato-invoice.policyworks.com.au/) [Direct (Stripe)]: Check Australian tax invoices against the ATO tax invoice requirements in seconds. Simple invoice form, 1-click demos, pass or fail cards citing the GST Act, plus a JSON API and MC
 - [Global Peppol, UBL 2.1 and EN 16931 E-Invoice API](https://peppol.policyworks.com.au/) [Direct (Stripe)]: Validate Peppol BIS 3.0, UBL 2.1, EN 16931 and CII e-invoices in seconds. Load a sample, drop in your .xml file and see line-level rule errors with fix hints before you pay.
@@ -65,6 +74,7 @@
 - [Nexus Line](https://nexus-line.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Nexus Line with audit-ready output and direct Stripe checkout.
 - [Global EDI X12 and UN/EDIFACT Validator, Parser and JSON Mapper API + MCP](https://edi-qa-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Global EDI X12 and UN/EDIFACT Validator, Parser and JSON Mapper API + MCP with audit-ready output and direct Stripe checkout.
 - [Exemption Certificate Renewal (P98)](https://exemption-certificate-renewal.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Exemption Certificate Renewal (P98) with audit-ready output and direct Stripe checkout.
+- [VAT Evidence Watch (P06)](https://vat-evidence-watch.steve-cc1.workers.dev/) [Direct (Stripe)]: Review EU and UK VAT registrations, location signals and registry evidence from order data or CSV, with weekly Monday rechecks, an audit readiness dashboard, and accountant ledger, exceptions and JSON evidence pack exports. US$18.99/mo.
 
 ## 4. Finance, Payout Audit, RevOps & Billing Reconciliation (29 live)
 
@@ -130,7 +140,7 @@
 - [Global Email Deliverability and Domain Auth Auditor](https://mail-auth-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Audit domain email authentication, count SPF lookups and analyse raw email headers.
 - [Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) and ARIA HTML Auditor API + MCP](https://a11y-qa-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) and ARIA HTML Auditor API + MCP with audit-ready output and direct Stripe checkout.
 
-## 7. Ecommerce Feeds, Logistics, Barcode & SEO QA (15 live)
+## 7. Ecommerce Feeds, Logistics, Barcode & SEO QA (24 live)
 
 - [Feed QA API](https://feed-qa-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Feed QA API with audit-ready output and direct Stripe checkout.
 - [Marketplace Feed GTIN, EAN, UPC and ISBN Collision Auditor API](https://gtin-collision-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Marketplace Feed GTIN, EAN, UPC and ISBN Collision Auditor API with audit-ready output and direct Stripe checkout.
@@ -147,6 +157,15 @@
 - [B2B Quote Margin Guard (P92)](https://b2b-quote-margin-guard.steve-cc1.workers.dev/) [Direct (Stripe)]: Wholesale quote profitability and approvals for Shopify B2B: landed-margin waterfall, quantity-break simulator, floor breach and margin leak flags, approvals and draft order handoff, and a locked cost-basis ledger. US$179/mo.
 - [Wholesale Exposure Board (P51)](https://wholesale-exposure-board.steve-cc1.workers.dev/) [Direct (Stripe)]: Shopify Plus B2B net-terms credit control and overdue receivables queue: overdue invoice ageing, company exposure and credit utilisation, credit-hold preflight simulator, and audit exports. US$149/mo.
 - [Promo Margin Sentinel (P53)](https://promo-margin-sentinel.steve-cc1.workers.dev/) [Direct (Stripe)]: Promo stack margin protection for Shopify stores: promo combination leaderboard, order margin waterfall, breached order and annualised leakage totals, and a pre-campaign what-if simulator. US$129/mo.
+- [Dispute Evidence Ledger (P12)](https://dispute-evidence-ledger.steve-cc1.workers.dev/) [Direct (Stripe)]: Standalone chargeback evidence workbench for risk and finance teams: reason-code evidence checklists and case ledger, usable directly or connected to Shopify, with flat monthly pricing and no percentage recovery fees. US$179/mo.
+- [Market Margin Simulator (P14)](https://market-margin-simulator.steve-cc1.workers.dev/) [Direct (Stripe)]: Cross-border pricing and landed-margin workbench for finance and merchandising teams: SKU-by-market contribution heatmaps, DDP versus DAP landed-cost waterfalls, and duty, import VAT or GST, FX and promotional margin-floor simulations. US$199/mo.
+- [Warehouse Split Cost (P52)](https://warehouse-split-cost.steve-cc1.workers.dev/) [Direct (Stripe)]: Multi-node freight intelligence for Shopify stores: split leakage board, avoidable second-parcel tracking, order split audit and a rebalance simulator with ranked SKU transfer decisions. US$199/mo.
+- [Credit Liability Close (P54)](https://credit-liability-close.steve-cc1.workers.dev/) [Direct (Stripe)]: Deferred revenue and gift card redemption engine: reconciles deferred gift card and store credit liabilities against general ledger control accounts by period and currency, with journal CSV, reconciliation CSV and audit chain JSON exports. US$149/mo.
+- [Return Pattern Review (P55)](https://return-pattern-review.steve-cc1.workers.dev/) [Direct (Stripe)]: Portal-agnostic cross-market return pattern workbench: net unrecoverable loss after inventory recovery, flagged review cases by severity, read-only with pseudonymous IDs and human review only. US$179/mo.
+- [Prepay Cohort Lab (P56)](https://prepay-cohort-lab.steve-cc1.workers.dev/) [Direct (Stripe)]: Prepay cohort contribution heatmap and sensitivity lab: prepay discount by uptake matrix across 3, 6 and 12 month terms, hurdle and break-even checks, and term comparison. US$149/mo.
+- [Bundle Freight Lab (P57)](https://bundle-freight-lab.steve-cc1.workers.dev/) [Direct (Stripe)]: Bundle freight analysis for Shopify stores: compares order subtotals against parcel volume to test bundle and free-shipping thresholds, with formula-safe CSV and audit JSON exports. US$129/mo.
+- [Price Parity Monitor (P89)](https://price-parity-monitor.steve-cc1.workers.dev/) [Direct (Stripe)]: Shopify multi-currency price parity monitor: tracks cross-border parity drift and VAT stripping across EU and UK markets, flags arbitrage and MAP breaches, and runs a repricing simulator with an audit ledger. US$149/mo.
+- [Checkout Friction Studio (P90)](https://checkout-friction-studio.steve-cc1.workers.dev/) [Direct (Stripe)]: Checkout friction analysis for Shopify stores: six-step checkout funnel and coverage by country, device and gateway, gateway decline triage, and a recovery priority simulator with audit exports. US$129/mo.
 
 ## 8. AI Agent Guardrails, Data Quality & API Contract QA (11 live)
 
