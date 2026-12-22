@@ -25,6 +25,11 @@
   <url><loc>https://bundle-freight-lab.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://price-parity-monitor.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://checkout-friction-studio.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://agent-checkout-replay.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://access-journey-replay.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://pause-save-ledger.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://supplier-cost-drift-board.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://theme-release-comparator.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://apify.com/policyworks/sitemap-link-auditor</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://apify.com/policyworks/ausgeo-crosswalk</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://apify.com/policyworks/clean-page-extractor</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -126,4 +131,8 @@
   <url><loc>https://i18n-qa-api.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mcp-canary.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://vat-evidence-watch.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://catalog-link-watch.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://variant-choice-studio.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://locale-release-monitor.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-ingestion-qa.steve-cc1.workers.dev/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>

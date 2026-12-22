@@ -1,6 +1,6 @@
 # PolicyWorks Class 1 & Class 2 Live B2B Product Catalog
 
-> 126 verified live B2B products (121 Direct Stripe feeds/workbenches/APIs + 5 Apify Store PPE Actors). Updated 2026-12-22.
+> 135 verified live B2B products (130 Direct Stripe feeds/workbenches/APIs + 5 Apify Store PPE Actors). Updated 2026-12-22.
 > Publisher: PolicyWorks Pty Ltd (ABN 62 634 377 987, Brisbane, Australia). Contact: support@policyworks.com.au
 
 ## Flagship High-ARPU B2B Products
@@ -30,6 +30,11 @@
 - [Bundle Freight Lab (P57)](https://bundle-freight-lab.steve-cc1.workers.dev/) [Direct (Stripe)]: Bundle freight analysis for Shopify stores: compares order subtotals against parcel volume to test bundle and free-shipping thresholds, with formula-safe CSV and audit JSON exports. US$129/mo.
 - [Price Parity Monitor (P89)](https://price-parity-monitor.steve-cc1.workers.dev/) [Direct (Stripe)]: Shopify multi-currency price parity monitor: tracks cross-border parity drift and VAT stripping across EU and UK markets, flags arbitrage and MAP breaches, and runs a repricing simulator with an audit ledger. US$149/mo.
 - [Checkout Friction Studio (P90)](https://checkout-friction-studio.steve-cc1.workers.dev/) [Direct (Stripe)]: Checkout friction analysis for Shopify stores: six-step checkout funnel and coverage by country, device and gateway, gateway decline triage, and a recovery priority simulator with audit exports. US$129/mo.
+- [Agent Checkout Replay (P11)](https://agent-checkout-replay.steve-cc1.workers.dev/) [Direct (Stripe)]: Checkout readiness workbench that compares one test basket across five markets and five agent profiles, from capability discovery to checkout handoff, with a market-by-journey dashboard. US$129/mo.
+- [Access Journey Replay (P13)](https://access-journey-replay.steve-cc1.workers.dev/) [Direct (Stripe)]: Keyboard access journey replay for Shopify storefronts: scores each journey stage, compares a preview theme against the published theme, and flags theme regressions before you publish, with evidence JSON, CSV and HTML reports. US$149/mo.
+- [Pause Save Ledger (P37)](https://pause-save-ledger.steve-cc1.workers.dev/) [Direct (Stripe)]: Subscription retention ledger that tracks accepted save offers (pause, skip, discount, swap) through paid renewal and repeat cancellation, with cohort views, a retention waterfall and a simulator. US$119/mo.
+- [Supplier Cost Drift Board (P39)](https://supplier-cost-drift-board.steve-cc1.workers.dev/) [Direct (Stripe)]: Tracks supplier cost increases, SKU margin erosion and repricing recovery plans: SKU drift board, row diffs, repricing simulator, and supplier feeds with quarantine. US$149/mo.
+- [Theme Release Comparator (P40)](https://theme-release-comparator.steve-cc1.workers.dev/) [Direct (Stripe)]: Compares candidate Shopify theme releases against live production across performance, layout, DOM and script budgets before publishing, with release evidence for theme QA. US$129/mo.
 
 ## 1. Biotech, Clinical, Aviation & Regulatory Intelligence Feeds (10 live)
 
@@ -140,7 +145,7 @@
 - [Global Email Deliverability and Domain Auth Auditor](https://mail-auth-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Audit domain email authentication, count SPF lookups and analyse raw email headers.
 - [Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) and ARIA HTML Auditor API + MCP](https://a11y-qa-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) and ARIA HTML Auditor API + MCP with audit-ready output and direct Stripe checkout.
 
-## 7. Ecommerce Feeds, Logistics, Barcode & SEO QA (24 live)
+## 7. Ecommerce Feeds, Logistics, Barcode & SEO QA (31 live)
 
 - [Feed QA API](https://feed-qa-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Feed QA API with audit-ready output and direct Stripe checkout.
 - [Marketplace Feed GTIN, EAN, UPC and ISBN Collision Auditor API](https://gtin-collision-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Marketplace Feed GTIN, EAN, UPC and ISBN Collision Auditor API with audit-ready output and direct Stripe checkout.
@@ -166,8 +171,15 @@
 - [Bundle Freight Lab (P57)](https://bundle-freight-lab.steve-cc1.workers.dev/) [Direct (Stripe)]: Bundle freight analysis for Shopify stores: compares order subtotals against parcel volume to test bundle and free-shipping thresholds, with formula-safe CSV and audit JSON exports. US$129/mo.
 - [Price Parity Monitor (P89)](https://price-parity-monitor.steve-cc1.workers.dev/) [Direct (Stripe)]: Shopify multi-currency price parity monitor: tracks cross-border parity drift and VAT stripping across EU and UK markets, flags arbitrage and MAP breaches, and runs a repricing simulator with an audit ledger. US$149/mo.
 - [Checkout Friction Studio (P90)](https://checkout-friction-studio.steve-cc1.workers.dev/) [Direct (Stripe)]: Checkout friction analysis for Shopify stores: six-step checkout funnel and coverage by country, device and gateway, gateway decline triage, and a recovery priority simulator with audit exports. US$129/mo.
+- [Agent Checkout Replay (P11)](https://agent-checkout-replay.steve-cc1.workers.dev/) [Direct (Stripe)]: Checkout readiness workbench that compares one test basket across five markets and five agent profiles, from capability discovery to checkout handoff, with a market-by-journey dashboard. US$129/mo.
+- [Access Journey Replay (P13)](https://access-journey-replay.steve-cc1.workers.dev/) [Direct (Stripe)]: Keyboard access journey replay for Shopify storefronts: scores each journey stage, compares a preview theme against the published theme, and flags theme regressions before you publish, with evidence JSON, CSV and HTML reports. US$149/mo.
+- [Pause Save Ledger (P37)](https://pause-save-ledger.steve-cc1.workers.dev/) [Direct (Stripe)]: Subscription retention ledger that tracks accepted save offers (pause, skip, discount, swap) through paid renewal and repeat cancellation, with cohort views, a retention waterfall and a simulator. US$119/mo.
+- [Supplier Cost Drift Board (P39)](https://supplier-cost-drift-board.steve-cc1.workers.dev/) [Direct (Stripe)]: Tracks supplier cost increases, SKU margin erosion and repricing recovery plans: SKU drift board, row diffs, repricing simulator, and supplier feeds with quarantine. US$149/mo.
+- [Theme Release Comparator (P40)](https://theme-release-comparator.steve-cc1.workers.dev/) [Direct (Stripe)]: Compares candidate Shopify theme releases against live production across performance, layout, DOM and script budgets before publishing, with release evidence for theme QA. US$129/mo.
+- [Catalog Link Watch (P03)](https://catalog-link-watch.steve-cc1.workers.dev/) [Direct (Stripe)]: Shopify storefront link and SEO monitor that checks up to 250 URLs on your own store domains every week and shows only what changed: broken links, redirect chains, canonical mismatches, noindex changes and HTTPS redirect problems. US$9/mo.
+- [Variant Choice Studio (P38)](https://variant-choice-studio.steve-cc1.workers.dev/) [Direct (Stripe)]: Finds and fixes confusing product choices across a Shopify catalogue: option-matrix friction, dead variant combinations and conversion lift opportunities, with CSV and JSON exports. US$79/mo.
 
-## 8. AI Agent Guardrails, Data Quality & API Contract QA (11 live)
+## 8. AI Agent Guardrails, Data Quality & API Contract QA (13 live)
 
 - [API Contract API](https://api-contract-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for API Contract API with audit-ready output and direct Stripe checkout.
 - [JSON Schema and MCP Tool-Contract Breaking-Change Diff API](https://json-schema-diff-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for JSON Schema and MCP Tool-Contract Breaking-Change Diff API with audit-ready output and direct Stripe checkout.
@@ -180,3 +192,5 @@
 - [Global i18n, ICU MessageFormat, Pluralisation and Localisation QA API + MCP](https://i18n-qa-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Global i18n, ICU MessageFormat, Pluralisation and Localisation QA API + MCP with audit-ready output and direct Stripe checkout.
 - [MCP Canary](https://mcp-canary.steve-cc1.workers.dev/) [Direct (Stripe)]: Check remote MCP servers for downtime and changes to their tool schemas.
 - [Clean Page Extractor: Web Page to Markdown for LLMs and RAG](https://apify.com/policyworks/clean-page-extractor) [Apify Store]: Turn public web pages into clean, LLM-ready Markdown plus JSON metadata, headings, tables and links for RAG and AI agents. US$0.005 per page.
+- [Locale Release Monitor (P08)](https://locale-release-monitor.steve-cc1.workers.dev/) [Direct (Stripe)]: International storefront release QA that audits hreflang reciprocity, canonical alignment, indexability, untranslated fallback copy and currency drift across every regional storefront on every release. US$49/mo.
+- [AI Ingestion QA (P09)](https://ai-ingestion-qa.steve-cc1.workers.dev/) [Direct (Stripe)]: RAG document preflight gate that audits documents before embedding: blocks PII, prompt injection and broken chunks in Markdown, HTML, JSONL and chunked knowledge bases, scores every item from 0 to 100 and exports cleaned chunks with remediation steps. US$49/mo.

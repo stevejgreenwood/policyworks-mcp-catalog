@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T21:50:00+10:00",
+  "generated_at": "2026-12-22T22:00:00+10:00",
   "publisher": "PolicyWorks Pty Ltd (ABN 62 634 377 987)",
   "scope": "Class 1 and Class 2 live products only (Passive Reserve excluded)",
   "counts": {
-    "total_live": 126,
-    "direct_stripe": 121,
+    "total_live": 135,
+    "direct_stripe": 130,
     "apify_store": 5,
-    "flagship_high_arpu": 25,
+    "flagship_high_arpu": 30,
     "custom_domain_policyworks_com_au": 10
   },
   "flagship_ids": [
@@ -35,7 +35,12 @@
     56,
     57,
     89,
-    90
+    90,
+    11,
+    13,
+    37,
+    39,
+    40
   ],
   "clusters": [
     {
@@ -85,14 +90,14 @@
       "id": "ecommerce-feeds-logistics-seo",
       "name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
       "revenue_tier": "Tier 3 - Broad B2B Commerce & Ops",
-      "product_count": 24
+      "product_count": 31
     },
     {
       "rank": 8,
       "id": "ai-agent-data-api-contracts",
       "name": "AI Agent Guardrails, Data Quality & API Contract QA",
       "revenue_tier": "Tier 3 - Developer & AI Engineering",
-      "product_count": 11
+      "product_count": 13
     }
   ],
   "products": [
@@ -1858,6 +1863,132 @@
       "url": "https://vat-evidence-watch.steve-cc1.workers.dev/",
       "http_status": 200,
       "description": "Review EU and UK VAT registrations, location signals and registry evidence from order data or CSV, with weekly Monday rechecks, an audit readiness dashboard, and accountant ledger, exceptions and JSON evidence pack exports. US$18.99/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 11,
+      "name": "Agent Checkout Replay (P11)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://agent-checkout-replay.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Checkout readiness workbench that compares one test basket across five markets and five agent profiles, from capability discovery to checkout handoff, with a market-by-journey dashboard. US$129/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 13,
+      "name": "Access Journey Replay (P13)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://access-journey-replay.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Keyboard access journey replay for Shopify storefronts: scores each journey stage, compares a preview theme against the published theme, and flags theme regressions before you publish, with evidence JSON, CSV and HTML reports. US$149/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 37,
+      "name": "Pause Save Ledger (P37)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://pause-save-ledger.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Subscription retention ledger that tracks accepted save offers (pause, skip, discount, swap) through paid renewal and repeat cancellation, with cohort views, a retention waterfall and a simulator. US$119/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 39,
+      "name": "Supplier Cost Drift Board (P39)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://supplier-cost-drift-board.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Tracks supplier cost increases, SKU margin erosion and repricing recovery plans: SKU drift board, row diffs, repricing simulator, and supplier feeds with quarantine. US$149/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 40,
+      "name": "Theme Release Comparator (P40)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": true,
+      "priority": 1,
+      "url": "https://theme-release-comparator.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Compares candidate Shopify theme releases against live production across performance, layout, DOM and script budgets before publishing, with release evidence for theme QA. US$129/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 3,
+      "name": "Catalog Link Watch (P03)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": false,
+      "priority": 0.8,
+      "url": "https://catalog-link-watch.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Shopify storefront link and SEO monitor that checks up to 250 URLs on your own store domains every week and shows only what changed: broken links, redirect chains, canonical mismatches, noindex changes and HTTPS redirect problems. US$9/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 38,
+      "name": "Variant Choice Studio (P38)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 7,
+      "cluster_id": "ecommerce-feeds-logistics-seo",
+      "cluster_name": "Ecommerce Feeds, Logistics, Barcode & SEO QA",
+      "flagship_high_arpu": false,
+      "priority": 0.8,
+      "url": "https://variant-choice-studio.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "Finds and fixes confusing product choices across a Shopify catalogue: option-matrix friction, dead variant combinations and conversion lift opportunities, with CSV and JSON exports. US$79/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 8,
+      "name": "Locale Release Monitor (P08)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 8,
+      "cluster_id": "ai-agent-data-api-contracts",
+      "cluster_name": "AI Agent Guardrails, Data Quality & API Contract QA",
+      "flagship_high_arpu": false,
+      "priority": 0.8,
+      "url": "https://locale-release-monitor.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "International storefront release QA that audits hreflang reciprocity, canonical alignment, indexability, untranslated fallback copy and currency drift across every regional storefront on every release. US$49/mo.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": 9,
+      "name": "AI Ingestion QA (P09)",
+      "channel": "Direct (Stripe)",
+      "cluster_rank": 8,
+      "cluster_id": "ai-agent-data-api-contracts",
+      "cluster_name": "AI Agent Guardrails, Data Quality & API Contract QA",
+      "flagship_high_arpu": false,
+      "priority": 0.8,
+      "url": "https://ai-ingestion-qa.steve-cc1.workers.dev/",
+      "http_status": 200,
+      "description": "RAG document preflight gate that audits documents before embedding: blocks PII, prompt injection and broken chunks in Markdown, HTML, JSONL and chunked knowledge bases, scores every item from 0 to 100 and exports cleaned chunks with remediation steps. US$49/mo.",
       "verified_at": "2026-12-22"
     }
   ]
