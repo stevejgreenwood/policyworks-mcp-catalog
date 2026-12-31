@@ -6,7 +6,8 @@
 ## Flagship High-ARPU B2B Products
 
 - [Clinical and Regulatory Milestone Ledger (P81)](https://clinical.policyworks.com.au/) [Direct (Stripe)]: Weekly clinical and regulatory milestone ledger tracking Phase 3 trial catalysts, trial updates, FDA drug approvals and supplemental approvals from ClinicalTrials.gov and openFDA D
-- [Sanctions and Export List Change Ledger (P77)](https://sanctions.policyworks.com.au/) [Direct (Stripe)]: Machine-readable weekly sanctions and export-control change ledger across US Treasury OFAC, US Commerce BIS/ITA CSL, and UK FCDO/OFSI. PII-stripped, formula-safe CSV and JSON.
+- [Sanctions and Export List Change Ledger (P77)](https://sanctions.policyworks.com.au/) [Direct (Stripe)]: Weekly change ledger from US Treasury OFAC SDN and Non-SDN lists and UK Sanctions List entities and ships. Contains personal information: names and listed identifiers of designated individuals. Formula-safe CSV and JSON.
+  - Personal information: names of individuals designated on OFAC SDN and Non-SDN lists, with published aliases (up to six per record), sanctions programs and official listing identifiers. The dataset contains no dates of birth, places of birth, nationalities, residential addresses or identity document numbers, and no other personal information. Use only for lawful sanctions screening and compliance purposes. Verify against the official source before acting. Correction or removal requests: contact support@policyworks.com.au.
 - [ATO Tax Invoice Checker API](https://ato-invoice.policyworks.com.au/) [Direct (Stripe)]: Check Australian tax invoices against the ATO tax invoice requirements in seconds. Simple invoice form, 1-click demos, pass or fail cards citing the GST Act, plus a JSON API and MC
 - [Global Peppol, UBL 2.1 and EN 16931 E-Invoice API](https://peppol.policyworks.com.au/) [Direct (Stripe)]: Validate Peppol BIS 3.0, UBL 2.1, EN 16931 and CII e-invoices in seconds. Load a sample, drop in your .xml file and see line-level rule errors with fix hints before you pay.
 - [Settlement Fee Inspector (P74)](https://settlement.policyworks.com.au/) [Direct (Stripe)]: Settlement Fee Inspector audits Amazon, Shopify and Stripe settlement reports against effective-dated rate cards, flags fee overcharges and exports claim packets. US$199/mo.
@@ -51,7 +52,7 @@
 
 ## 2. Sanctions, Export Controls, Trade & Customs Compliance (15 live)
 
-- [Sanctions and Export List Change Ledger (P77)](https://sanctions.policyworks.com.au/) [Direct (Stripe)]: Machine-readable weekly sanctions and export-control change ledger across US Treasury OFAC, US Commerce BIS/ITA CSL, and UK FCDO/OFSI. PII-stripped, formula-safe CSV and JSON.
+- [Sanctions and Export List Change Ledger (P77)](https://sanctions.policyworks.com.au/) [Direct (Stripe)]: Weekly change ledger from US Treasury OFAC SDN and Non-SDN lists and UK Sanctions List entities and ships. Contains personal information: names and listed identifiers of designated individuals. Formula-safe CSV and JSON.
 - [Trade Validation Pack (P10)](https://trade-validation-pack.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Trade Validation Pack (P10) with audit-ready output and direct Stripe checkout.
 - [B2B Counterparty Name and High-Risk Jurisdiction Screening API](https://sanctions-match-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for B2B Counterparty Name and High-Risk Jurisdiction Screening API with audit-ready output and direct Stripe checkout.
 - [Global HS Code API](https://hs-code-api.steve-cc1.workers.dev/) [Direct (Stripe)]: Deterministic B2B validation workbench and API for Global HS Code API with audit-ready output and direct Stripe checkout.
