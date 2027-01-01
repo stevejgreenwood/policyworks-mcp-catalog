@@ -9,7 +9,7 @@ Checks business tax ID and company registration number formats and checksums for
 
 ## Authentication
 
-No authentication. Connecting and listing tools needs no sign-in. The free tier allows 25 validations per day. Paid use sends a prepaid API key as `X-API-Key` or `Authorization: Bearer`.
+No authentication. Connecting and listing tools needs no sign-in. The free tier allows 10 validations per hashed IP per UTC day. Paid use sends a prepaid API key as `X-API-Key` or `Authorization: Bearer`.
 
 ## Tools
 
@@ -25,7 +25,7 @@ Prices are in US dollars with no tax added.
 
 | Pack | Price | Credits |
 | --- | --- | --- |
-| Free | US$0 | 25 validations per day |
+| Free | US$0 | 10 validations per IP per day |
 | Starter | US$19 | 2,500 credits |
 | Pro | US$49 | 15,000 credits |
 | Team | US$149 | 75,000 credits |

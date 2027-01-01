@@ -9,7 +9,7 @@ Validates Peppol invoices against EN 16931 and supported regional e-invoice prof
 
 ## Authentication
 
-Connecting and listing tools needs no sign-in. The free allowance is 25 calls per hashed IP per UTC day. For more, use OAuth 2.1 (authorisation code with PKCE S256 and dynamic client registration) or send a prepaid API key as `X-API-Key` or `Authorization: Bearer`.
+Connecting and listing tools needs no sign-in. The free allowance for anonymous calls is 5 per hashed IP per UTC day. For more, use OAuth 2.1 (authorisation code with PKCE S256 and dynamic client registration) or send a prepaid API key as `X-API-Key` or `Authorization: Bearer`.
 
 ## Tools
 
@@ -26,7 +26,7 @@ Prices are in US dollars with no tax added.
 
 | Pack | Price | Credits |
 | --- | --- | --- |
-| Free | US$0 | 25 calls per IP per day |
+| Free | US$0 | 5 calls per IP per day |
 | Starter | US$19 | 2,500 credits |
 | Pro | US$49 | 15,000 credits |
 | Team | US$149 | 75,000 credits |
